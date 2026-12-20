@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff5f7">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Miss You">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <title>Miss You ♡</title>
+</head>
+<body>
+  <main class="app">
+    <div class="sparkle" aria-hidden="true">✦　♡　✦</div>
+    <p class="eyebrow">A VERY IMPORTANT COMMUNICATION SYSTEM</p>
+    <h1>miss you<span>♡</span></h1>
+    <p class="subtitle">For when texting is simply too much effort.</p>
+
+    <label class="message-label" for="notificationMessage">Your notification message</label>
+    <textarea id="notificationMessage" maxlength="180" rows="3"
+      placeholder="Type what you want their notification to say…"></textarea>
+    <p class="hint message-hint">This is the message that will appear on their phone (up to 180 characters).</p>
+
+    <button id="sendButton" class="send-button" disabled>
+      <span class="button-heart">♥</span>
+      COME ENTERTAIN<br>ME BITCH
+    </button>
+
+    <button id="emergencyButton" class="emergency-button" disabled>
+      <span class="emergency-icon">🚨</span>
+      EMERGENCY
+    </button>
+    <p class="hint emergency-hint">Only use this for something urgent. It sends a distinct emergency alert.</p>
+
+    <p id="status" class="status" role="status">Set up your little hotline below ♡</p>
+
+    <section id="chatSection" class="chat-section" aria-labelledby="chatTitle" hidden>
+      <div class="chat-heading">
+        <h2 id="chatTitle">Recent messages</h2>
+        <span class="live-indicator"><span></span> LIVE</span>
+      </div>
+      <div id="chatMessages" class="chat-messages" aria-live="polite">
+        <p class="chat-empty">Your recent messages will appear here ♡</p>
+      </div>
+      <p class="hint chat-hint">Showing the latest five messages between your phones.</p>
+    </section>
+
+    <section class="setup" aria-labelledby="setupTitle">
+      <h2 id="setupTitle">First-time setup</h2>
+      <label>
+        Your name
+        <input id="displayName" maxlength="40" placeholder="e.g. menace #1" autocomplete="nickname">
+      </label>
+      <label>
+        Shared secret code
+        <input id="pairCode" maxlength="100" placeholder="Make up a private code together" autocomplete="off">
+      </label>
+      <p class="hint">Both of you must use the exact same code. Keep it private and use a long, hard-to-guess phrase.</p>
+      <button id="connectButton" class="connect-button">Connect this iPhone</button>
+      <button id="logoutButton" class="connect-button logout-button" type="button" hidden>Log Out</button>
+    </section>
+
+    <p class="footer">two phones · one shared brain cell</p>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
